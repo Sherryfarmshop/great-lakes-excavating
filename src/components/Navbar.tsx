@@ -14,16 +14,13 @@ const navLinks = [
 const serviceDropdown = [
   { label: 'Septic Systems', href: '#septic' },
   { label: 'Site Prep & Excavation', href: '#site-prep' },
-  { label: 'Shoreline & Breakwalls', href: '#shoreline' },
   { label: 'Driveways & Grading', href: '#driveways' },
   { label: 'Land Clearing', href: '#land-clearing' },
-  { label: 'Demolition', href: '#demolition' },
   { label: 'Hydro Seeding', href: '#hydroseeding' },
   { label: 'Brush Hogging', href: '#brush-hogging' },
   { label: 'Drainage & Ditch Work', href: '#drainage' },
   { label: 'Culverts', href: '#culverts' },
   { label: 'Trenching', href: '#trenching' },
-  { label: 'Retaining Walls', href: '#retaining-walls' },
 ];
 
 export default function Navbar() {

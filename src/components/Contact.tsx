@@ -5,6 +5,17 @@ import { useState } from 'react';
 export default function Contact() {
   const [submitted, setSubmitted] = useState(false);
 
+  const [copyStatus, setCopyStatus] = useState('');
+
+  async function copyNumber() {
+    try {
+      await navigator.clipboard.writeText('(231) 330-4745');
+      setCopyStatus('Number copied.');
+    } catch {
+      setCopyStatus('Select the number above to copy it manually.');
+    }
+  }
+
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     setSubmitted(true);
@@ -42,10 +53,14 @@ export default function Contact() {
                 <a href="tel:2313304745" className="inline-block bg-[#D9651A] hover:bg-[#c05716] text-[#F2E8D8] font-bold px-6 py-3 rounded text-base tracking-wide transition-colors shadow-md">
                   Call Now
                 </a>
+                <button type="button" onClick={copyNumber} className="rounded border border-current px-6 py-3 font-bold">
+                  Copy Number
+                </button>
                 <a href="sms:2313304745" className="inline-block bg-[#1F2A22] hover:bg-[#2a3d2e] text-[#F2E8D8] font-bold px-6 py-3 rounded text-base tracking-wide transition-colors shadow-md">
                   Text Now
                 </a>
               </div>
+              <p role="status">{copyStatus}</p>
             </div>
 
             {/* Service area + hours — grouped */}
@@ -68,7 +83,7 @@ export default function Contact() {
             <div className="bg-[#1F2A22] rounded-lg p-4 text-cream">
               <p className="font-bold text-[#D9651A] text-sm mb-1">Flood &amp; Storm Damage?</p>
               <p className="text-cream/75 text-xs leading-relaxed">
-                Call us. We prioritize cleanup and demolition for affected families across Northern Michigan. Available 7 days a week.
+                Call us. We prioritize cleanup for affected families across Northern Michigan. Available 7 days a week.
               </p>
             </div>
 
@@ -103,10 +118,8 @@ export default function Contact() {
                     <option value="">Select a service...</option>
                     <option>Septic System Installation &amp; Replacement</option>
                     <option>Site Preparation &amp; Foundation Excavation</option>
-                    <option>Shoreline Protection &amp; Breakwall Installation</option>
                     <option>Driveway Installation &amp; Grading</option>
                     <option>Land Clearing</option>
-                    <option>Demolition</option>
                     <option>Pond Digging &amp; Construction</option>
                     <option>Drainage &amp; Ditch Work</option>
                     <option>Culverts &amp; Water Control</option>

@@ -14,12 +14,6 @@ const primaryServices = [
     img: '/images/site-prep.jpg',
   },
   {
-    id: 'shoreline',
-    title: 'Shoreline Protection & Breakwall Installation',
-    desc: 'Protect your waterfront property with durable shoreline solutions, including breakwalls, riprap, and erosion control. We work with Northern Michigan lakefront conditions to stabilize and protect your shoreline from long-term damage.',
-    img: '/images/gallery-7.jpg',
-  },
-  {
     id: 'driveways',
     title: 'Driveway Installation & Grading',
     desc: 'We install gravel driveways for homes, farms, cabins, pole barns, new builds, and rural properties across Northern Michigan. If you are looking for a gravel driveway installer or driveway installation contractor, we can help with excavation, base prep, grading, drainage, culverts, and final surface work.',
@@ -58,12 +52,6 @@ const secondaryServices = [
     desc: 'We provide residential trenching services for water lines, electrical lines, drainage systems, culverts, and other underground utility or land improvement needs. We can also handle backfilling, grading, and hydro seeding after trenching.',
     img: '/images/gallery-1.jpg',
   },
-  {
-    id: 'retaining-walls',
-    title: 'Retaining Walls',
-    desc: 'We provide residential retaining wall work for properties that need soil support, slope control, driveway edge support, erosion control, or improved land use. We can help with excavation, base preparation, drainage, retaining wall blocks, backfill, and grading.',
-    img: '/images/gallery-6.jpg',
-  },
 ];
 
 export default function Services() {
@@ -90,27 +78,9 @@ export default function Services() {
           ))}
         </div>
 
-        {/* Demolition Featured Banner */}
-        <div id="demolition" className="scroll-mt-32 bg-dark-brown rounded-lg overflow-hidden mb-16 shadow-xl">
-          <div className="grid md:grid-cols-2">
-            <div className="relative aspect-[16/10] md:aspect-auto">
-              <Image src="/images/demolition.jpg" alt="Demolition services" fill className="object-cover" />
-            </div>
-            <div className="p-10 flex flex-col justify-center">
-              <h3 className="font-heading text-3xl text-accent-orange mb-4">Demolition Services &amp; Debris Removal</h3>
-              <p className="text-cream/90 text-lg leading-relaxed mb-6 text-left">
-                We provide home demolition, old home demolition, barn removal, garage demolition, shed removal, debris cleanup, and site preparation across Northern Michigan. From teardown to debris removal and site cleanup, we prepare your property for rebuilding.
-              </p>
-              <a href="#contact" className="inline-block bg-[#D9651A] hover:bg-[#c05716] text-[#F2E8D8] px-8 py-3 rounded text-lg font-bold transition-colors w-fit shadow-md">
-                Get a Demolition Quote →
-              </a>
-            </div>
-          </div>
-        </div>
-
         {/* Secondary Services */}
         <h3 className="font-heading text-xl text-center mt-16 mb-10 font-black uppercase tracking-widest text-[#1F2A22]">More Ways We Help You Get the Job Done</h3>
-        <div className="grid md:grid-cols-2 lg:grid-cols-5 gap-6">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
           {secondaryServices.map((svc) => (
             <div key={svc.title} id={svc.id} className="scroll-mt-32 bg-[#F2E8D8] rounded-lg overflow-hidden shadow-[0_4px_16px_rgba(0,0,0,0.12)] border border-[#C9B896] hover:shadow-lg transition-shadow">
               <div className="relative aspect-[4/3]">
@@ -130,7 +100,7 @@ export default function Services() {
             Questions About Excavation, Septic, Driveways, or Hydro Seeding?
           </h3>
           <p className="text-[#D4C9B5] text-base leading-relaxed mb-8 max-w-2xl mx-auto">
-            Have questions about septic system installation, excavation services, driveway grading, land clearing, drainage culverts, trenching, brush hogging, demolition, retaining walls, or hydro seeding in Northern Michigan? Visit our FAQ page for answers to common questions about land work, pricing factors, site preparation, and property restoration.
+            Have questions about septic system installation, excavation services, driveway grading, land clearing, drainage culverts, trenching, brush hogging, or hydro seeding in Northern Michigan? Visit our FAQ page for answers to common questions about land work, pricing factors, site preparation, and property restoration.
           </p>
           <a href="/excavation-land-work-faqs" className="inline-block bg-[#D9651A] hover:bg-[#c05716] text-[#F2E8D8] px-8 py-4 rounded text-lg font-bold tracking-wide transition-colors shadow-lg">
             View FAQs

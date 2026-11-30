@@ -19,7 +19,7 @@ export default function Hero() {
 
         {/* Service line */}
         <p className="text-sm sm:text-base text-tan tracking-wide mb-3 drop-shadow">
-          Septic &bull; Site Prep &bull; Land Clearing &bull; Driveways &bull; Drainage &bull; Hydro Seeding &bull; Demolition
+          Septic &bull; Site Prep &bull; Land Clearing &bull; Driveways &bull; Drainage &bull; Hydro Seeding
         </p>
 
         {/* Location */}

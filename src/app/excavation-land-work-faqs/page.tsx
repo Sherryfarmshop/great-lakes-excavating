@@ -4,7 +4,7 @@ import Footer from '@/components/Footer';
 
 export const metadata: Metadata = {
   title: 'Excavation, Septic, Driveway & Land Work FAQs | Northwoods Land Work',
-  description: 'Answers to common questions about excavation, septic system installation, driveway grading, land clearing, drainage, culverts, trenching, brush hogging, demolition, retaining walls, and hydro seeding in Northern Michigan.',
+  description: 'Answers to common questions about excavation, septic system installation, driveway grading, land clearing, drainage, culverts, trenching, brush hogging, and hydro seeding in Northern Michigan.',
 };
 
 const faqSections = [
@@ -144,40 +144,6 @@ const faqSections = [
       },
     ],
   },
-  {
-    heading: 'Demolition Questions',
-    faqs: [
-      {
-        q: 'Do you tear down old homes and barns?',
-        a: 'Yes. We provide old home demolition, barn removal, garage demolition, shed removal, debris cleanup, and site preparation.',
-      },
-      {
-        q: 'Do you clean up after demolition?',
-        a: 'Yes. We can handle teardown, debris removal, site cleanup, grading, and preparation for the next use.',
-      },
-      {
-        q: 'Do you prepare the site after demolition?',
-        a: 'Yes. After demolition, we can grade the area, improve drainage, prepare the site for rebuilding, and hydro seed disturbed soil when needed.',
-      },
-    ],
-  },
-  {
-    heading: 'Retaining Wall Questions',
-    faqs: [
-      {
-        q: 'Do you build retaining walls?',
-        a: 'Yes. We provide residential retaining wall work, including excavation, base preparation, drainage, retaining wall blocks, backfill, and grading.',
-      },
-      {
-        q: 'Why does a retaining wall need drainage?',
-        a: 'Drainage helps relieve water pressure behind the wall, which can reduce movement, settling, and long-term wall failure.',
-      },
-      {
-        q: 'Can a retaining wall help with slopes or driveway edges?',
-        a: 'Yes. Retaining walls can help with soil support, slope control, driveway edge support, erosion control, and improved land use.',
-      },
-    ],
-  },
 ];
 
 export default function FAQPage() {
@@ -192,7 +158,7 @@ export default function FAQPage() {
           </h1>
 
           <p className="text-[#1F2A22]/80 text-lg leading-relaxed mb-12 max-w-3xl">
-            Have questions about excavation, septic systems, driveway grading, land clearing, drainage, culverts, trenching, brush hogging, demolition, retaining walls, or hydro seeding? Northwoods Land Work serves Charlevoix, Petoskey, Cheboygan, Gaylord, Traverse City, and surrounding Northern Michigan areas.
+            Have questions about excavation, septic systems, driveway grading, land clearing, drainage, culverts, trenching, brush hogging, or hydro seeding? Northwoods Land Work serves Charlevoix, Petoskey, Cheboygan, Gaylord, Traverse City, and surrounding Northern Michigan areas.
           </p>
 
           {faqSections.map((section) => (
@@ -217,7 +183,7 @@ export default function FAQPage() {
               Still Have Questions?
             </h2>
             <p className="text-[#D4C9B5] text-base leading-relaxed mb-8 max-w-2xl mx-auto">
-              Northwoods Land Work helps homeowners, builders, farms, and rural property owners with excavation, septic systems, driveways, drainage, land clearing, demolition, trenching, brush hogging, retaining walls, and hydro seeding across Northern Michigan.
+              Northwoods Land Work helps homeowners, builders, farms, and rural property owners with excavation, septic systems, driveways, drainage, land clearing, trenching, brush hogging, and hydro seeding across Northern Michigan.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a href="/#contact" className="inline-block bg-[#D9651A] hover:bg-[#c05716] text-[#F2E8D8] px-8 py-4 rounded text-lg font-bold tracking-wide transition-colors shadow-lg">
