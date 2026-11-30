@@ -107,8 +107,8 @@ export default function Navbar() {
             <a href="/excavation-land-work-faqs" className="text-cream hover:text-accent-orange transition-colors text-sm font-semibold tracking-wider uppercase">
               FAQs
             </a>
-            <a href="tel:2313304745" className="bg-[#D9651A] hover:bg-[#c05716] text-[#F2E8D8] px-6 py-3 rounded font-bold text-base tracking-wide transition-colors shadow-md">
-              Call Now
+            <a href="/#contact" aria-label="Contact Scott at (231) 330-4745" className="whitespace-nowrap bg-[#D9651A] hover:bg-[#c05716] text-[#F2E8D8] px-6 py-3 rounded font-bold text-base tracking-wide transition-colors shadow-md">
+              (231) 330-4745
             </a>
           </div>
 
