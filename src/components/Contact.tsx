@@ -16,10 +16,32 @@ export default function Contact() {
     }
   }
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const [sending, setSending] = useState(false);
+  const [failed, setFailed] = useState(false);
+
+  async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
-    setSubmitted(true);
-  };
+    if (sending) return;
+    const data = new FormData(e.currentTarget);
+    data.set('_subject', 'Northwoods Land Work estimate request');
+    setSending(true);
+    setFailed(false);
+    try {
+      const response = await fetch('https://formsubmit.co/ajax/Northwoodslandwork@gmail.com', {
+        method: 'POST',
+        headers: { Accept: 'application/json' },
+        body: data,
+        signal: AbortSignal.timeout(30000),
+      });
+      const result = await response.json();
+      if (!response.ok || String(result.success) !== 'true' || /activat/i.test(result.message ?? '')) throw new Error('Unconfirmed');
+      setSubmitted(true);
+    } catch {
+      setFailed(true);
+    } finally {
+      setSending(false);
+    }
+  }
 
   return (
     <section id="contact" className="py-20 bg-cream">
@@ -130,8 +152,9 @@ export default function Contact() {
                   <label htmlFor="details" className="block text-sm font-semibold text-dark-text mb-1">Project Details</label>
                   <textarea id="details" name="details" rows={4} className="w-full border border-tan rounded px-4 py-3 focus:outline-none focus:ring-2 focus:ring-forest text-dark-text resize-none" placeholder="Tell us about your project — location, timeline, anything helpful..." />
                 </div>
-                <button type="submit" className="w-full bg-[#D9651A] hover:bg-[#c05716] text-[#F2E8D8] py-4 rounded text-lg font-bold tracking-wide transition-colors shadow-md">
-                  Send Estimate Request
+                {failed && <p role="alert">Delivery could not be confirmed. Try again or call Scott at (231) 330-4745.</p>}
+                <button disabled={sending} type="submit" className="w-full bg-[#D9651A] hover:bg-[#c05716] text-[#F2E8D8] py-4 rounded text-lg font-bold tracking-wide transition-colors shadow-md">
+                  {sending ? 'Sending…' : 'Send Estimate Request'}
                 </button>
               </form>
             )}
