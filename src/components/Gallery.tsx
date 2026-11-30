@@ -6,7 +6,6 @@ import Image from 'next/image';
 const images = [
   { src: '/images/driveway-new.jpg', alt: 'Skid steer grading driveway in Northern Michigan' },
   { src: '/images/gallery-before-after-driveway.jpg', alt: 'Driveway installation and grading project Charlevoix Michigan' },
-  { src: '/images/gallery-before-after-pond.jpg', alt: 'Pond excavation and construction Northern Michigan' },
 
   { src: '/images/gallery-before-after-clearing.jpg', alt: 'Land clearing project Petoskey Michigan' },
   { src: '/images/gallery-before-after-drainage.jpg', alt: 'Drainage and ditch work Northern Michigan' },
