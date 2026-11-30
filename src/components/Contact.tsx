@@ -120,7 +120,6 @@ export default function Contact() {
                     <option>Site Preparation &amp; Foundation Excavation</option>
                     <option>Driveway Installation &amp; Grading</option>
                     <option>Land Clearing</option>
-                    <option>Pond Digging &amp; Construction</option>
                     <option>Drainage &amp; Ditch Work</option>
                     <option>Culverts &amp; Water Control</option>
                     <option>Trenching</option>
